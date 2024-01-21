@@ -1,15 +1,6 @@
 Welcome to the Project VI wiki!
 
-
-How to Set up the Project:
-
-Main Directories:
-
-Dependencies:
-
-Testing:
-
-Additional Resources:
+Created by Alistar, Amir, Consmin and Andrew
 
 
 
