@@ -1,6 +1,6 @@
 Welcome to the Project VI Wiki!
 
-Created by Alistar, Amir, Consmin and Andrew
+Created by Alistair, Amir, Cosmin, Sebastian, and Andrew
 
 
 
