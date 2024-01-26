@@ -7,7 +7,7 @@
 4. Enter Valid Password
 5. Submit Valid Data
 
-**Expected Result: ** Success, A user has Successfully created an account.
+**Expected Result:** Success, A user has Successfully created an account.
 
 
 **UserRegistration_DuplicateUsername_Failure**
@@ -17,5 +17,5 @@
 4. Enter Valid Password
 5. Submit Valid Data
 
-**Expected Result: ** Failure, A user was denied in creating an Account.
+**Expected Result:** Failure, A user was denied in creating an Account.
 
