@@ -11,6 +11,8 @@
 
 
 
+
+
 **UserRegistration_DuplicateUsername_Failure**
 1. Ensure the User is already registered in the system.
 2. Open Registration Page
