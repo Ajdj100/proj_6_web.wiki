@@ -1,5 +1,5 @@
 # Database
-This project uses a MySQL database to store information. The database can be imported locally via the 'webproject.sql' file. The import command would be:
+This project uses a MySQL database to store information. The database can be imported locally via the 'webproject.sql' file. The import command is:
 ```powershell
 mysql -u [user] -p webproject < webproject.sql
 ```
