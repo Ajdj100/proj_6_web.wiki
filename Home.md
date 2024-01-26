@@ -9,9 +9,9 @@ Our project aims to be a space for users to share many different interesting and
 
 * **Article Hosting**
 
-* ***Comments**
+* **Comments**
 
-* ***Secure Data Storage**
+* **Secure Data Storage**
 
 
 
